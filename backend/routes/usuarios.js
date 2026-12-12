@@ -65,7 +65,7 @@ function conferirSenha(senha, senhaArmazenada) {
 }
 
 // Cadastro de usuários
-router.post("/", validarUsuario, (req, res) => {
+router.post("/usuarios", validarUsuario, (req, res) => {
   const usuarios = lerUsuarios();
 
   const email = req.body.email.trim().toLowerCase();
