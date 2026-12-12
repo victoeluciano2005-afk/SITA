@@ -1,6 +1,10 @@
 
+
 const express = require("express");
 const cors = require("cors");
+
+const hortalicasRoutes = require("./routes/hortalicas");
+const usuariosRoutes = require("./routes/usuarios");
 
 const app = express();
 const PORT = 3000;
@@ -9,7 +13,7 @@ const PORT = 3000;
 app.use(cors());
 app.use(express.json());
 
-// Log de todas as requisições
+// Log global das requisições
 app.use((req, res, next) => {
   const horario = new Date().toLocaleString("pt-BR");
 
@@ -29,7 +33,11 @@ app.get("/", (req, res) => {
   });
 });
 
-// Inicialização do servidor
+// Conexão das rotas
+app.use("/hortalicas", hortalicasRoutes);
+app.use("/", usuariosRoutes);
+
+// Inicialização
 app.listen(PORT, () => {
   console.log(`Servidor SiTa rodando na porta ${PORT}`);
 });
