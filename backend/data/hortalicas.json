@@ -1,0 +1,17 @@
+
+[
+  {
+    "id": 1,
+    "nome": "Alface",
+    "preco": 3.50,
+    "cicloDias": 60,
+    "phIdeal": "6.0 a 6.8"
+  },
+  {
+    "id": 2,
+    "nome": "Tomate",
+    "preco": 5.00,
+    "cicloDias": 100,
+    "phIdeal": "5.5 a 6.5"
+  }
+]
