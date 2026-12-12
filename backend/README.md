@@ -53,4 +53,6 @@ npm start
 O servidor será iniciado na porta 3000.
 
 ## Integrantes
-Adicionar os nomes completos dos integrantes do grupo.
+
+- Victor Luciano
+- Kaio Vinicius
