@@ -1,0 +1,1 @@
+Capturas de tela dos testes da API SiTa.
