@@ -17,7 +17,7 @@ app.use((req, res, next) => {
   const horario = new Date().toLocaleString("pt-BR");
 
   console.log(
-  `[SiTa - Grupo: Victor Luciano e Kaio Vinicius] ${horario} | ${req.method} | ${req.originalUrl}`
+  `[SiTa - Grupo: Victor Luciano Marques Bezerra e Kaio Vinicius da Silva Santana] ${horario} | ${req.method} | ${req.originalUrl}`
 );
 
   next();
