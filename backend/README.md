@@ -63,5 +63,5 @@ O servidor será iniciado na porta 3000.
 
 ## Integrantes
 
-- Victor Luciano
-- Kaio Vinicius
+- Victor Luciano Marques Bezerra 
+- Kaio Vinicius Da Silva Santana 
