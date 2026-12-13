@@ -33,14 +33,23 @@ desenvolvida para o projeto SiTa (Sistema de Horta).
 - POST /usuarios
 - POST /login
 
-## Middlewares
-- validarId
-- validarUsuario
-- validarLogin
-- validarDadosHortalica
-- validarCicloCultivo
-- verificarArquivo
-- CORS, JSON e log global.
+## Middlewares por rota
+
+### Hortaliças
+- GET /hortalicas: verificarArquivo.
+- GET /hortalicas/:id: verificarArquivo e validarId.
+- POST /hortalicas: verificarArquivo, validarDadosHortalica e validarCicloCultivo.
+- PUT /hortalicas/:id: verificarArquivo, validarId, validarDadosHortalica e validarCicloCultivo.
+- DELETE /hortalicas/:id: verificarArquivo e validarId.
+
+### Usuários
+- POST /usuarios: validarUsuario.
+- POST /login: validarLogin.
+
+### Middlewares globais
+- CORS: permite requisições de diferentes origens.
+- JSON: interpreta dados enviados em JSON.
+- Log global: registra horário, método e rota acessada.
 
 ## Executar o projeto
 
