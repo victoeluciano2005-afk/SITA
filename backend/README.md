@@ -1,7 +1,7 @@
 
 # SiTa - Backend
 
-## Descrição
+## Atualiza documentação dos middlewares
 API de gerenciamento de informações sobre hortaliças,
 desenvolvida para o projeto SiTa (Sistema de Horta).
 
